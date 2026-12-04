@@ -1,0 +1,65 @@
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zvučna ploča</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #ffcc00;
+        }
+
+        button {
+            width: 130px;
+            height: 100px;
+            margin: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            background-color: #ffcc00;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        #poruka {
+            font-size: 24px;
+            color: lightgreen;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎵 MOJA ZVUČNA PLOČA 🎵</h1>
+
+    <p>Klikni na gumb ili pritisni odgovarajuću tipku!</p>
+
+    <button id="gumbA">Bubanj<br>A</button>
+    <button id="gumbS">Zvono<br>S</button>
+    <button id="gumbD">Pljesak<br>D</button>
+    <button id="gumbF">Efekt<br>F</button>
+
+    <h2 id="poruka">Pritisni neku tipku!</h2>
+
+    <audio id="bubanj" src="bubanj.mp3"></audio>
+    <audio id="zvono" src="zvono.mp3"></audio>
+    <audio id="pljesak" src="pljesak.mp3"></audio>
+    <audio id="efekt" src="efekt.mp3"></audio>
+
+    <script src="zad1.js"></script>
+
+</body>
+</html>

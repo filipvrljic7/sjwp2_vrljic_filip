@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kviz s vremenskim ograničenjem</title>
+</head>
+<body>
+
+    <h1>Kviz znanja</h1>
+
+    <div id="kviz">
+        <h2 id="pitanje">Pitanje će se prikazati ovdje</h2>
+
+        <p>Preostalo vrijeme: <span id="vrijeme">10</span> sekundi</p>
+
+        <div id="odgovori"></div>
+
+        <p id="poruka"></p>
+    </div>
+
+    <div id="rezultat" style="display: none;">
+        <h2>Kviz je završen!</h2>
+        <p id="bodovi"></p>
+        <button onclick="novaIgra()">Nova igra</button>
+    </div>
+
+    <script src="zad3.js"></script>
+
+</body>
+</html>
